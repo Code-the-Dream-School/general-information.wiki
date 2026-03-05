@@ -39,4 +39,13 @@ A student will have successfully completed their class if:
 
 
 # Registration Process
-A student is not officially enrolled in a class until they have completed the registration form.  Registration forms and deadlines for new students, students returning from a leave of absence whose applications are approved, or students re-applying after a denied petition to continue whose applications are approved will be sent by email on the date when acceptance offers are scheduled to go out (see Results Date on the [Code the Dream Application page](https://codethedream.org/apply/)).  Students who are continuing as scheduled on their track will receive the registration instructions at the start of the registration period (usually the start of week 8 of their current class) and have two weeks to complete their registration.
+A student is not officially enrolled in a class until both of the following are met:
+* pre-requisites, meaning:
+   * successfully completed a current class (for current students) 
+   * submitted a petition to continue and received an approval (for retaking students) 
+   * received an approval of an application (for new, leave of absence, and retaking students whose petition was denied)
+* completed the registration form by the registration deadline
+
+Registration forms and deadlines for new students, students returning from a leave of absence whose applications are approved, or students re-applying after a denied petition to continue whose applications are approved will be sent by email on the date when acceptance offers are scheduled to go out (see Results Date on the [Code the Dream Application page](https://codethedream.org/apply/)).  
+
+Students who are continuing as scheduled on their track will receive the registration instructions at the start of the registration period (usually the start of week 8 of their current class) and have two weeks to complete their registration.
